@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shirleen Mukami | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Sora:wght@400;600;700;800&family=Roboto+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="assets/icons/favicon.ico">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="#" class="logo">Shirleen<span>Mukami</span></a>
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#projects">Projects</a>
+                <a href="#skills">Skills</a>
+                <a href="#contact">Contact</a>
+                <button class="theme-toggle" id="themeToggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+            </div>
+            <button class="menu-toggle" id="menuToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Home/Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <span class="eyebrow">Aspiring Software Developer</span>
+                <h1 class="hero-title">Hi, I'm <span class="highlight">Shirleen</span></h1>
+                <h2 class="hero-subtitle">I build things for the web.</h2>
+                <p class="hero-description">
+                    Currently in my final year of a Diploma in Computer Science at Chuka University,
+                    graduating in 2026, with a strong
+                    foundation in programming, databases, and web technologies gained through coursework
+                    and hands-on projects. I enjoy working in teams, solving real-world problems, and
+                    turning ideas into functional software.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">View My Work</a>
+                    <a href="assets/resume.pdf" class="btn btn-secondary" download>Download CV</a>
+                </div>
+                <div class="social-links">
+                    <a href="https://github.com/Shirleen2728" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="https://linkedin.com/in/Shirleen-Mukami" target="_blank" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                    <a href="https://x.com/Skamie_shirl" target="_blank" title="X (Twitter)"><i class="fab fa-x-twitter"></i></a>
+                    <a href="https://instagram.com/Skamie_shirl" target="_blank" title="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="mailto:shirleenmurithi5@gmail.com" title="Email"><i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="dot-pattern"></div>
+                <div class="image-placeholder">
+                    <i class="fas fa-user-circle"></i>
+                </div>
+                <div class="code-float-card">
+                    <div class="code-header">
+                        <span>&lt;/&gt; Code</span>
+                        <span class="status-dot"></span>
+                    </div>
+                    <pre><span class="tok-key">const</span> student = <span class="tok-punc">{</span>
+  name: <span class="tok-str">"Shirleen"</span>,
+  skills: [<span class="tok-str">"HTML"</span>, <span class="tok-str">"CSS"</span>,
+    <span class="tok-str">"JavaScript"</span>],
+  passion: <span class="tok-str">"Building for
+    the web"</span>
+<span class="tok-punc">};</span></pre>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about">
+        <div class="container">
+            <div class="section-header">
+                <span class="eyebrow">About Me</span>
+                <h2 class="section-title">I'm passionate about creating digital solutions</h2>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>
+                        Hello! I'm Shirleen Mukami Murithi, an aspiring software developer in my final
+                        year of a Diploma in Computer Science at Chuka University, graduating in 2026.
+                        I have a strong foundation in programming, database, and web technologies gained
+                        through both coursework and hands-on projects.
+                    </p>
+                    <p>
+                        I enjoy working in team environments, solving real-world problems, and turning
+                        ideas into functional software — from full-stack web apps to mobile applications
+                        built with Flutter and Dart.
+                    </p>
+                    <p>
+                        I completed a four-month industrial attachment in the IT department of Meru
+                        Central Coffee Co-operative Union, where I gained hands-on experience in technical
+                        support, hardware maintenance, software deployment, and data management.
+                    </p>
+                    <div class="about-details">
+                        <div class="detail">
+                            <h3>Education</h3>
+                            <p><strong>Diploma in Computer Science</strong> (Final Year)</p>
+                            <p>Chuka University · Graduating 2026</p>
+                            <p style="margin-top: 10px;"><strong>Certificate in Computer Science</strong></p>
+                            <p>Chuka University · 07/2023 – 04/2024</p>
+                        </div>
+                        <div class="detail">
+                            <h3>Experience</h3>
+                            <p><strong>Student Software Developer</strong></p>
+                            <p>Chuka University, Computer Science Dept. · 01/2026 – Present</p>
+                            <p style="margin-top: 10px;"><strong>IT Industrial Attachment</strong></p>
+                            <p>Meru Central Coffee Co-operative Union · 01/2026 – 04/2026</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-stats">
+                    <div class="stat">
+                        <div class="stat-icon"><i class="fas fa-code-branch"></i></div>
+                        <h3>3+</h3>
+                        <p>Projects Completed</p>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-icon"><i class="fas fa-layer-group"></i></div>
+                        <h3>10+</h3>
+                        <p>Technologies Learned</p>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-icon"><i class="fas fa-mug-hot"></i></div>
+                        <h3>1</h3>
+                        <p>Industrial Attachment</p>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-icon"><i class="fas fa-heart"></i></div>
+                        <h3>2</h3>
+                        <p>Languages Spoken</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Progress Section -->
+    <section class="section skills-progress">
+        <div class="container">
+            <div class="section-header">
+                <span class="eyebrow">My Skills</span>
+                <h2 class="section-title">Technologies I Work With</h2>
+            </div>
+            <div class="skills-bars">
+                <div class="skill-bar-item">
+                    <div class="skill-bar-top">
+                        <span class="skill-name"><i class="fab fa-html5"></i>HTML & CSS</span>
+                        <span class="skill-percent">85%</span>
+                    </div>
+                    <div class="skill-bar-track"><div class="skill-bar-fill" data-width="85"></div></div>
+                </div>
+                <div class="skill-bar-item">
+                    <div class="skill-bar-top">
+                        <span class="skill-name"><i class="fab fa-js"></i>JavaScript</span>
+                        <span class="skill-percent">80%</span>
+                    </div>
+                    <div class="skill-bar-track"><div class="skill-bar-fill" data-width="80"></div></div>
+                </div>
+                <div class="skill-bar-item">
+                    <div class="skill-bar-top">
+                        <span class="skill-name"><i class="fab fa-python"></i>Python</span>
+                        <span class="skill-percent">80%</span>
+                    </div>
+                    <div class="skill-bar-track"><div class="skill-bar-fill" data-width="80"></div></div>
+                </div>
+                <div class="skill-bar-item">
+                    <div class="skill-bar-top">
+                        <span class="skill-name"><i class="fas fa-mobile-screen-button"></i>Dart & Flutter</span>
+                        <span class="skill-percent">75%</span>
+                    </div>
+                    <div class="skill-bar-track"><div class="skill-bar-fill" data-width="75"></div></div>
+                </div>
+                <div class="skill-bar-item">
+                    <div class="skill-bar-top">
+                        <span class="skill-name"><i class="fab fa-node-js"></i>Node.js</span>
+                        <span class="skill-percent">75%</span>
+                    </div>
+                    <div class="skill-bar-track"><div class="skill-bar-fill" data-width="75"></div></div>
+                </div>
+                <div class="skill-bar-item">
+                    <div class="skill-bar-top">
+                        <span class="skill-name"><i class="fas fa-database"></i>MongoDB</span>
+                        <span class="skill-percent">70%</span>
+                    </div>
+                    <div class="skill-bar-track"><div class="skill-bar-fill" data-width="70"></div></div>
+                </div>
+                <div class="skill-bar-item">
+                    <div class="skill-bar-top">
+                        <span class="skill-name"><i class="fas fa-database"></i>SQL & MySQL</span>
+                        <span class="skill-percent">70%</span>
+                    </div>
+                    <div class="skill-bar-track"><div class="skill-bar-fill" data-width="70"></div></div>
+                </div>
+                <div class="skill-bar-item">
+                    <div class="skill-bar-top">
+                        <span class="skill-name"><i class="fas fa-code"></i>Java</span>
+                        <span class="skill-percent">65%</span>
+                    </div>
+                    <div class="skill-bar-track"><div class="skill-bar-fill" data-width="65"></div></div>
+                </div>
+                <div class="skill-bar-item">
+                    <div class="skill-bar-top">
+                        <span class="skill-name"><i class="fas fa-code"></i>C++</span>
+                        <span class="skill-percent">65%</span>
+                    </div>
+                    <div class="skill-bar-track"><div class="skill-bar-fill" data-width="65"></div></div>
+                </div>
+                <div class="skill-bar-item">
+                    <div class="skill-bar-top">
+                        <span class="skill-name"><i class="fab fa-git-alt"></i>Git & GitHub</span>
+                        <span class="skill-percent">75%</span>
+                    </div>
+                    <div class="skill-bar-track"><div class="skill-bar-fill" data-width="75"></div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section projects">
+        <div class="container">
+            <div class="section-header">
+                <span class="eyebrow">Featured Projects</span>
+                <h2 class="section-title">Some of My Recent Work</h2>
+            </div>
+            <div class="projects-grid">
+                <!-- Project 1 - Online Shop -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <span class="project-number">01</span>
+                        <div class="image-placeholder ecommerce">
+                            <i class="fas fa-shopping-cart"></i>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Online Shop</h3>
+                        <p class="project-description">
+                            A comprehensive backend system for an online store, built as a full-stack
+                            personal project. <span style="opacity:0.7;">(08/2025 – 01/2026)</span>
+                        </p>
+                        <div class="project-tech">
+                            <span>Node.js</span>
+                            <span>MongoDB</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/Shirleen2728" target="_blank">
+                                <i class="fab fa-github"></i> Code
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 - Flutter Mobile Application -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <span class="project-number">02</span>
+                        <div class="image-placeholder task-manager">
+                            <i class="fas fa-mobile-screen-button"></i>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Flutter Mobile Application</h3>
+                        <p class="project-description">
+                            A mobile app focused on self-care and daily maintenance routines.
+                            <span style="opacity:0.7;">(2025 – 01/2026)</span>
+                        </p>
+                        <div class="project-tech">
+                            <span>Dart</span>
+                            <span>Flutter</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/Shirleen2728" target="_blank">
+                                <i class="fab fa-github"></i> Code
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 - Calculator Web Application -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <span class="project-number">03</span>
+                        <div class="image-placeholder weather-app">
+                            <i class="fas fa-calculator"></i>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Calculator Web Application</h3>
+                        <p class="project-description">
+                            A fully functional web-based calculator handling a range of arithmetic
+                            operations. <span style="opacity:0.7;">(07/2024 – 03/2025)</span>
+                        </p>
+                        <div class="project-tech">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/Shirleen2728" target="_blank">
+                                <i class="fab fa-github"></i> Code
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <p style="text-align:center; margin-top: 2.5rem; color: var(--text-muted); font-size: 0.9rem;">
+                Want the exact repo links? Update the <code>href="https://github.com/Shirleen2728"</code>
+                placeholders above with each project's specific repository URL.
+            </p>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section skills">
+        <div class="container">
+            <div class="section-header">
+                <span class="eyebrow">By Category</span>
+                <h2 class="section-title">Skills & Technologies</h2>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3><i class="fas fa-code"></i> Languages</h3>
+                    <div class="skill-items">
+                        <span class="skill-item">Python</span>
+                        <span class="skill-item">JavaScript</span>
+                        <span class="skill-item">C++</span>
+                        <span class="skill-item">Java</span>
+                        <span class="skill-item">Dart</span>
+                        <span class="skill-item">HTML & CSS</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3><i class="fas fa-server"></i> Frameworks &amp; Data</h3>
+                    <div class="skill-items">
+                        <span class="skill-item">Node.js</span>
+                        <span class="skill-item">Flutter</span>
+                        <span class="skill-item">MongoDB</span>
+                        <span class="skill-item">SQL</span>
+                        <span class="skill-item">MySQL</span>
+                        <span class="skill-item">XAMPP</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3><i class="fas fa-people-group"></i> Working Style</h3>
+                    <div class="skill-items">
+                        <span class="skill-item">Teamwork</span>
+                        <span class="skill-item">Problem Solving</span>
+                        <span class="skill-item">Communication</span>
+                        <span class="skill-item">Git & GitHub</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Recommendation Section -->
+    <section class="section recommendation">
+        <div class="container">
+            <div class="section-header">
+                <span class="eyebrow">Industrial Attachment</span>
+                <h2 class="section-title">What My Supervisors Say</h2>
+            </div>
+            <div class="testimonial-card">
+                <i class="fas fa-quote-left testimonial-quote-icon"></i>
+                <p class="testimonial-text">
+                    During her industrial attachment in our IT Department, Shirleen was exposed to
+                    technical support, hardware maintenance, software deployment, and data management.
+                    She was rated very good on conduct, acceptance of responsibility, punctuality, and
+                    public relations, and good on initiative, cooperation, and communication. In their
+                    closing remarks, her supervisors noted she has a bright future in the career she has
+                    chosen.
+                </p>
+                <div class="testimonial-author">
+                    <div class="testimonial-avatar"><i class="fas fa-user-tie"></i></div>
+                    <div>
+                        <h4>Jane Kiogora</h4>
+                        <p>Human Officer, Meru Central Coffee Co-operative Union</p>
+                    </div>
+                </div>
+                <a href="assets/recommendation-letter.pdf" target="_blank" class="testimonial-link">
+                    <i class="fas fa-file-pdf"></i> View full recommendation letter
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="eyebrow">Let's Work Together</span>
+                <h2 class="section-title">Get In Touch</h2>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Let's Connect!</h3>
+                    <p>I'm always open to discussing new opportunities, projects, or just chatting about tech.</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4>Email</h4>
+                                <p>shirleenmurithi5@gmail.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4>Location</h4>
+                                <p>Meru, Kenya</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h4>Phone</h4>
+                                <p>+254 743901081</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" id="subject" placeholder="Subject">
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">Shirleen<span>Mukami</span></div>
+                <p class="footer-text">Building digital experiences with clean code and creative solutions.</p>
+                <div class="footer-social">
+                    <a href="https://github.com/Shirleen2728" target="_blank"><i class="fab fa-github"></i></a>
+                    <a href="https://linkedin.com/in/Shirleen-Mukami" target="_blank"><i class="fab fa-linkedin"></i></a>
+                    <a href="https://x.com/Skamie_shirl" target="_blank"><i class="fab fa-x-twitter"></i></a>
+                    <a href="https://instagram.com/Skamie_shirl" target="_blank"><i class="fab fa-instagram"></i></a>
+                </div>
+                <p class="footer-copyright">&copy; <span id="currentYear"></span> Shirleen Mukami. All rights reserved.</p>
+                <p class="footer-note">Made with <i class="fas fa-heart"></i> and code</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
